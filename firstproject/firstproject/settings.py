@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-3dcm5$6$7%k!*#*n6*@i2a&4(oi$)pvbaxx=czcav)by0!%$#g
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['localhost','127.0.0.1','*','.us-south.codeengine.appdomain.cloud']
 
 
 # Application definition
